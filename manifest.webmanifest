@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "STORY ARCHIVE",
+  "short_name": "Story Archive",
+  "description": "나만의 소설 작품과 회차를 관리하는 개인 서재",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101116",
+  "theme_color": "#101116",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
